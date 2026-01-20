@@ -1,5 +1,4 @@
 def process_data(value):
-    print(type(value))
     if value is None:
         return "No data received"
     return value * 2
