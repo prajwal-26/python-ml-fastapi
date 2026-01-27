@@ -8,4 +8,14 @@
 - Functions for reusable logic
 - try/except for safe execution
 - Important for API validation and ML inference
+- Learned lists, tuples, sets, dictionaries
+- Practiced parsing API-like JSON payloads
+- Deduplicated features using sets
+- Crucial for ML feature handling & cloud APIs
 
+## Day 2 - File I/O, Modules & Logging
+
+- Read and wrote JSON files
+- Structured code using modules
+- Used logging instead of print
+- Essential for ML pipelines & cloud debugging
